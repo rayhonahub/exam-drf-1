@@ -1,0 +1,136 @@
+Саволи 1 - Вопрос 1
+тоҷикӣ: URL чист ва аз кадом қисмҳо иборат аст?
+русский: Что такое URL и из каких частей он состоит?
+
+Url in yak sislkae ki mo ba sahifaho mebarad
+HTTP, HTTPS 
+
+Саволи 2 - Вопрос 2
+тоҷикӣ: API чист ва барои чӣ дар веб-барномаҳо истифода мешавад?
+русский: Что такое API и зачем он используется в веб-приложениях?
+
+API in majmui qoidaho va vositahoe meboshad kii programistho metavonad bo hamdigar robita kunaand
+baroi on ki istifoda mekunem frontend ho metavonad kii az ruyi hamin kor kunaand
+
+Саволи 3 - Вопрос 3
+тоҷикӣ: JSON чист ва чаро дар API зиёд истифода мешавад?
+русский: Что такое JSON и почему он часто используется в API?
+
+Json in mo malumothoro bo tariqi json dodu girift mekunem baroi on ki be JSON API kornamekunad
+
+Саволи 4 - Вопрос 4
+тоҷикӣ: Протокол чист? HTTP ва HTTPS аз ҳам чӣ фарқ доранд?
+русский: Что такое протокол? Чем HTTP отличается от HTTPS?
+HTTP - in localkniy kor mekunad zashitash sustay HTTPS boshad in zashitai boquvvat dorad hacerhho nametavonad vayron kunad sistemaro
+
+
+Саволи 5 - Вопрос 5
+тоҷикӣ: Django REST Framework чист ва барои чӣ лозим аст?
+русский: Что такое Django REST Framework и зачем он нужен?
+
+Django REST Framework in kitobxonai python ast ki baroi soxtani DRF(kodhoi backend mobile va web) lozim ast 
+Mo metavonem bo yorii on CRUD va digar chizho sozem 
+
+Саволи 6 - Вопрос 6
+тоҷикӣ: Фарқи Django ва Django REST Framework дар чист?
+русский: В чём разница между Django и Django REST Framework?
+
+Django in mo dar on jo html forms yane mo ham kod va dizyn medodem va  istifoda meakrdem holo dar Django REST Framework mo faqat kodhoi backend menavisem 
+
+Саволи 7 - Вопрос 7
+тоҷикӣ: CRUD чист? Амалҳои асосии CRUD-ро номбар кунед.
+русский: Что такое CRUD? Назовите основные операции CRUD.
+CRUD - in metavonad mo malumoyhoro sozem udalit kunem izmenit kunem va dtail binem 
+C - CREATE(in mesozad)
+R - READ(in mexonad yane detail mebinem)
+U - UPDATE(in izmenit mekunad)
+D - DELETE(in udalit mekunad malumotro)
+
+Саволи 8 - Вопрос 8
+тоҷикӣ: Function-Based View дар DRF чист ва чӣ гуна барои API истифода мешавад?
+русский: Что такое Function-Based View в DRF и как он используется для API?
+
+Function-Based View funcksiyai python ast ki metaonad malumotro ba HTTP request responce kunad 
+mo dar drf bo yorii decorator istifoda mekunem baroi on istifoda mekunem kii tarzi soddatarin ast kii 
+mo mefahmem chi kor karaamonro baroi omuzish avval xub ast kii onro istifoda mekunem
+
+
+Саволи 9 - Вопрос 9
+тоҷикӣ: Postman чист ва барои тест кардани API чӣ гуна истифода мешавад?
+русский: Что такое Postman и как он используется для тестирования API?
+
+Postman in baroi create kardani malumot lozim ast mo dar injo malumotro create carda test mekunem
+
+Саволи 10 - Вопрос 10
+тоҷикӣ: Serializer дар DRF чист ва вазифаи асосии он кадом аст?
+русский: Что такое Serializer в DRF и какая у него основная задача?
+
+Be serializer API kor namekunad serializer in malumothoro ba json tabdil medihad 
+
+Саволи 11 - Вопрос 11
+тоҷикӣ: Фарқи Serializer ва ModelSerializer дар чист?
+русский: В чём разница между Serializer и ModelSerializer?
+
+Serializer in create update, fields namekunad avtomati mo xud onro menavisem 
+ModelSerializer boshad on create update ti tayor dorad on avtomati xudash avtomati mekunad
+
+Саволи 12 - Вопрос 12
+тоҷикӣ: Nested Serializer чист ва кай истифода мешавад?
+русский: Что такое Nested Serializer и когда он используется?
+
+Nested serializer in vaqee istifoda meshavad kii modelhoi forigenkey dorad yanebo yakdigar payvast hastand istifoda mekunem 
+
+Саволи 13 - Вопрос 13
+тоҷикӣ: Custom validation дар serializer чӣ маъно дорад? Мисол оред.
+русский: Что означает custom validation в serializer? Приведите пример.
+
+Mo dar serializer metavonem validation guzorem misol sinnu sol boyad 18 bolo boshad
+Yane custom serializer shart validatsiya guzoshtan dar serializer ast 
+
+Саволи 14 - Вопрос 14
+тоҷикӣ: Метод to_representation() барои чӣ истифода мешавад?
+русский: Для чего используется метод to_representation()?
+
+Maqsadi assoi in method az on iborat ast kii metavonad ba barnomasoz malumot dihad dar borai object 
+
+Саволи 15 - Вопрос 15
+тоҷикӣ: Filtering дар API чист ва барои чӣ лозим аст?
+русский: Что такое filtering в API и зачем он нужен?
+
+Filtering in malumothoro filter mekunad
+
+
+Саволи 16 - Вопрос 16
+тоҷикӣ: Search query дар DRF чӣ кор мекунад?
+русский: Что делает search query в DRF?
+
+Search in malumothoro search mekunad yane baroi malumot justuju kardan lozim ast
+
+Саволи 17 - Вопрос 17
+тоҷикӣ: Pagination чист ва чаро дар API истифода мешавад?
+русский: Что такое pagination и почему она используется в API?
+
+Pagination in paginatasiya mekunad yane sahifabandi guem ham meshavad yane mo dar yak sahifa boyad chandtogi nishon dihad mesanjem
+
+
+Саволи 18 - Вопрос 18
+тоҷикӣ: Фарқи APIView, GenericAPIView ва ViewSet дар чист?
+русский: В чём разница между APIView, GenericAPIView и ViewSet?
+
+ViewSet -> dar injo metodhoitayor hast kii mo metavonem hatto bo 2 xat cod purra CRUD sozem
+GenericAPIView -> in ham funcksiyahoi tayor dorad kii mo metavonem onro istifoda karda crud sozem 
+APIView mo dar -> injo purra crud ro bo logikai xud mesozem 
+
+Саволи 19 - Вопрос 19
+тоҷикӣ: Swagger ё OpenAPI Docs чист ва барои чӣ дар API лозим аст?
+русский: Что такое Swagger или OpenAPI Docs и зачем они нужны в API?
+
+Baoi on lozim ast kodhoi navistagii xudro test kunem va az ruyi onho frontend metavonad malumot girad 
+
+Саволи 20 - Вопрос 20
+тоҷикӣ: Дар API барои Blog ё Products кадом қисмҳо бояд бошанд: CRUD, nested serializers ва filtering чӣ гуна истифода мешаванд?
+русский: Какие части должны быть в API для Blog или Products: как используются CRUD, nested serializers и filtering?
+
+CRUD - in metavonad malumotro create update delete read kunad
+nested serializer in baroi modelhoi bo ham payvast lozima st 
+filtering in metavonad malumotro gilter kunad 
